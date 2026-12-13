@@ -1,37 +1,26 @@
-<h1 align="center">Hasan Malik DEMİRBACCAK</h1>
+# Hasan Malik DEMİRBACCAK
 
-<p align="center">
-  AI Engineer &nbsp;·&nbsp; Researcher at <b>VFLAI</b>
-</p>
+> Building AI systems that think, read and learn.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AI-111827?style=flat-square" alt="AI" />
-  <img src="https://img.shields.io/badge/NLP-111827?style=flat-square" alt="NLP" />
-  <img src="https://img.shields.io/badge/Machine%20Learning-111827?style=flat-square" alt="Machine Learning" />
-  <img src="https://img.shields.io/badge/Deep%20Learning-111827?style=flat-square" alt="Deep Learning" />
-</p>
+**AI Engineer** at [VFLAI](https://github.com/vflai) · Türkiye
 
----
+<br>
 
-### About
+| | |
+|:--|:--|
+| 🧠 **Research** | NLP · Machine Learning · Deep Learning |
+| 🛠️ **Build** | Applied AI, prototypes and hackathon projects |
+| 🌱 **Exploring** | Language models, agents and retrieval systems |
 
-I build and study intelligent systems. My work sits at the intersection of research and engineering: turning ideas in language and learning into models that run in the real world.
+<br>
 
-### Focus areas
+### Stack
 
-- **Natural Language Processing**: language models, text understanding, retrieval
-- **Machine Learning**: modeling, evaluation, experimentation
-- **Deep Learning**: neural architectures, training, optimization
-- **Applied AI**: hackathons, competitions and production-minded prototypes
+![Python](https://img.shields.io/badge/-Python-0f172a?style=for-the-badge&logo=python&logoColor=38bdf8)
+![PyTorch](https://img.shields.io/badge/-PyTorch-0f172a?style=for-the-badge&logo=pytorch&logoColor=f97316)
+![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-0f172a?style=for-the-badge&logo=huggingface&logoColor=facc15)
+![Kaggle](https://img.shields.io/badge/-Kaggle-0f172a?style=for-the-badge&logo=kaggle&logoColor=38bdf8)
 
-### Tech
+<br>
 
-<p>
-  <img src="https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/PyTorch-111827?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-111827?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/scikit--learn-111827?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/Kaggle-111827?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" />
-</p>
-
-<sub>Most of my work lives in private repositories.</sub>
+<sub>Selected work is kept in private repositories.</sub>
